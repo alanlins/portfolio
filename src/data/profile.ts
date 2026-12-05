@@ -171,6 +171,12 @@ export const portfolioProjects: ProjectPortfolio[] = [
     descriptionKey: "portfolio.crowd.description",
     link: "https://crowd-web.com.br",
   },
+  {
+    id: "the1000apps",
+    titleKey: "portfolio.the1000apps.title",
+    descriptionKey: "portfolio.the1000apps.description",
+    link: "https://the1000apps.github.io/",
+  },
 ];
 
 export const cvFiles = {

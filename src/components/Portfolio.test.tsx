@@ -12,5 +12,6 @@ describe("Portfolio", () => {
     render(<Portfolio />);
     expect(screen.getAllByText("Cine Dash")).toHaveLength(1);
     expect(screen.getAllByText("Crowd")).toHaveLength(1);
+    expect(screen.getAllByText("1000apps")).toHaveLength(1);
   });
 });

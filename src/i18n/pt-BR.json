@@ -117,6 +117,10 @@
     "crowd": {
       "title": "Crowd",
       "description": "App e site de condições de surf em tempo real (ondulação, maré, vento, clima) com comunidade colaborativa. Feito com React, React Native, NestJS, GraphQL e MongoDB."
+    },
+    "the1000apps": {
+      "title": "1000apps",
+      "description": "Lista dos meus apps Android publicados na Google Play Store. Feitos com Kotlin e Jetpack Compose."
     }
   },
   "contact": {
