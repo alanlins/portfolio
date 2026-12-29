@@ -118,6 +118,11 @@
       "title": "Crowd",
       "description": "App e site de condições de surf em tempo real (ondulação, maré, vento, clima) com comunidade colaborativa. Feito com React, React Native, NestJS, GraphQL e MongoDB."
     },
+    "smartHome": {
+      "title": "Casa inteligente com portal próprio",
+      "description": "Energia solar, câmeras, ar-condicionado, AdGuard e VPN num servidor em casa, com Home Assistant e um portal em FastAPI e React. Artigo com requisitos, compras, desafios, custos e resultados.",
+      "linkLabel": "Ler o artigo"
+    },
     "the1000apps": {
       "title": "1000apps",
       "description": "Lista dos meus apps Android publicados na Google Play Store. Feitos com Kotlin e Jetpack Compose."

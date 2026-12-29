@@ -154,6 +154,8 @@ export interface ProjectPortfolio {
   titleKey: string;
   descriptionKey: string;
   link: string;
+  /** Texto do link no lugar de "Acesso público: <url>" (ex.: artigo dentro do próprio site). */
+  linkLabelKey?: string;
 }
 
 // Placeholders — substituir por projetos reais (nome, descrição, stack, link)
@@ -176,6 +178,13 @@ export const portfolioProjects: ProjectPortfolio[] = [
     titleKey: "portfolio.the1000apps.title",
     descriptionKey: "portfolio.the1000apps.description",
     link: "https://the1000apps.github.io/",
+  },
+  {
+    id: "smart-home",
+    titleKey: "portfolio.smartHome.title",
+    descriptionKey: "portfolio.smartHome.description",
+    link: `${import.meta.env.BASE_URL}articles/smart-home/`,
+    linkLabelKey: "portfolio.smartHome.linkLabel",
   },
 ];
 

@@ -40,17 +40,25 @@ export function Portfolio() {
             <p className="text-sm text-ink-900/55 dark:text-paper-100/55">
               {t(project.descriptionKey)}
             </p>
-            <p className="text-sm text-ink-900/55 dark:text-paper-100/55">
-              {t("portfolio.publicAccess")}:{" "}
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-accent hover:underline"
-              >
-                {project.link}
-              </a>
-            </p>
+            {project.linkLabelKey ? (
+              <p className="text-sm">
+                <a href={project.link} className="font-medium text-accent hover:underline">
+                  {t(project.linkLabelKey)}
+                </a>
+              </p>
+            ) : (
+              <p className="text-sm text-ink-900/55 dark:text-paper-100/55">
+                {t("portfolio.publicAccess")}:{" "}
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  {project.link}
+                </a>
+              </p>
+            )}
           </motion.div>
         ))}
       </div>

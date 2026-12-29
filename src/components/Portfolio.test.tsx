@@ -14,4 +14,18 @@ describe("Portfolio", () => {
     expect(screen.getAllByText("Crowd")).toHaveLength(1);
     expect(screen.getAllByText("1000apps")).toHaveLength(1);
   });
+
+  it("links the smart home card to the article inside the site, in the same tab", () => {
+    render(<Portfolio />);
+    expect(screen.getByText("Casa inteligente com portal próprio")).toBeInTheDocument();
+    const link = screen.getByRole("link", { name: "Ler o artigo" });
+    expect(link).toHaveAttribute("href", "/articles/smart-home/");
+    expect(link).not.toHaveAttribute("target");
+  });
+
+  it("says the article is in Portuguese for other languages", async () => {
+    await i18n.changeLanguage("en-US");
+    render(<Portfolio />);
+    expect(screen.getByRole("link", { name: "Read the article (in Portuguese)" })).toBeInTheDocument();
+  });
 });
